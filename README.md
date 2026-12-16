@@ -16,8 +16,20 @@
 
 <br>
 
+<p align="center">
+  <img src="./assets/diver-banner.webp" alt="Diving over a coral reef at sunset with a laptop" width="860" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/kevolve">
+    <img src="https://sunset-profile-card.vercel.app/api/card" alt="GitHub summary and profile views" width="860" />
+  </a>
+</p>
+
 If you use my repos often, consider sending me a coffee! ☕
 
 <a href="https://www.buymeacoffee.com/ecolology" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-green.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kevolve&theme=vue)
+<!-- ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kevolve&theme=vue) -->
+
+
