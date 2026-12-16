@@ -1,4 +1,4 @@
-### Hello there! I'm Kevin (@ecolology) and welcome to my GitHub!
+### Hello there! I'm Kevin (@kevolve) and welcome to my GitHub!
 
 <img src="star-wars-hello-there.gif" alt="hello-there" width="200"/>
 
@@ -17,7 +17,7 @@
 <br>
 
 <p align="center">
-  <img src="./assets/diver-banner.webp" alt="Diving over a coral reef at sunset with a laptop" width="860" />
+  <img src="./diver-banner.webp" alt="Diving over a coral reef at sunset with a laptop" width="860" />
 </p>
 
 <p align="center">
