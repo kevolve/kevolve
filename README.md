@@ -10,6 +10,10 @@
   <a href="https://github.com/kevolve">
     <img src="https://sunset-profile-card.vercel.app/api/card" alt="GitHub summary and profile views" width="860" />
   </a>
+
+  <!-- u8views:start -->
+  <a href="https://u8views.com/github/kevolve"><img src="https://u8views.com/api/v1/github/profiles/57380212/views/day-week-month-total-count.svg" alt="kevolve profile views"></a>
+  <!-- u8views:end -->
 </p>
 
 
